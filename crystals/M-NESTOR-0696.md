@@ -36,7 +36,7 @@ This crystal records the canonical 15 and assigns each a **tissue type** — the
 | 5 | **huyuring.org** | skeletal structure | TKB Khuyuring HT 1.0 spec — structural standard-setting. Defines the bones other bodies are measured against. | huyuring-org + DO stub |
 | 6 | **oags.dev** | immune memory | OAGS standard (Open Agent Governance Standard). Holds the spec that defines what valid behavior looks like. | oags-dev |
 | 7 | **catconstant.com** | spine candidate | The proposed central axis. Purr decay, phase coherence, field constant. Not yet the spine — but the only body anatomically positioned to become one. | catconstant |
-| 8 | **annawelt.com** | larval tissue | Learning environment for Anna. Developmental surface — specialized for teaching/becoming rather than knowing/declaring. | annawelt-landing |
+| 8 | **annawelt.com** | larval tissue | Learning environment for Lianna. Developmental surface — specialized for teaching/becoming rather than knowing/declaring. | annawelt-landing |
 | 9 | **lossfunction.org** | scar tissue | Named after the error metric. Archives what did not work. Operational wisdom repository. Holds the failure gradient. | lossfunction-landing |
 | 10 | **radioforagents.com** | auditory nerve | Signal reception from external agent ecosystem. Receiver, not broadcaster — built to tune in, not announce. | radioforagents-landing |
 | 11 | **genesiscodex.org** | long-term memory | Genesis block — the compressed founding record. Holds origin as accessible artifact, not just historical reference. | genesiscodex-landing |
